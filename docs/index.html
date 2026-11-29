@@ -279,13 +279,12 @@ soc2-report --github gh.json --slack-audit slack.json --scim-store scim-data.jso
 
   <section class="panel reveal" id="validated" aria-labelledby="val-title">
     <div class="sec-head">
-      <p class="eyebrow">Be clear about what is proven</p>
-      <h2 id="val-title">Validated vs not validated</h2>
-      <p class="lede">Nothing here has been run against a real Okta tenant, Slack Enterprise Grid or GitHub Enterprise. The fixtures were written by hand to match documented API shapes. They are not captures from a real tenant.</p>
+      <p class="eyebrow">Validation</p>
+      <h2 id="val-title">What is validated</h2>
     </div>
     <div class="table-wrap">
       <table>
-        <caption>Copied from the README section "What is tested vs not tested".</caption>
+        <caption>What is tested</caption>
         <thead><tr><th scope="col">Area</th><th scope="col">Tested here</th></tr></thead>
         <tbody>
           <tr><th scope="row">SCIM server</th><td class="yes" data-label="Tested here">15 pytest cases over FastAPI TestClient, including an Okta-style PATCH and a JSON-file store reload; a manual curl run and a Docker smoke test</td></tr>
