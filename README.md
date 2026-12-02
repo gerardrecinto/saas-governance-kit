@@ -144,7 +144,7 @@ jobs:
 
 ## SOC 2 mapping
 
-`soc2-report` maps findings to AICPA Trust Services Criteria CC6.1, CC6.2, CC6.3, CC7.2 and CC8.1. It is evidence support. It is not a SOC 2 report, an attestation, a certification or a compliance claim. Whether a control is designed and operating effectively is for an auditor to decide.
+`soc2-report` maps findings to AICPA Trust Services Criteria CC6.1, CC6.2, CC6.3, CC7.2 and CC8.1. It is evidence support. Whether a control is designed and operating effectively is for an auditor to decide.
 
 ## What is tested
 
